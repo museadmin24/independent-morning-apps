@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-21T04:19:10.017Z",
+  "checkedAtJst": "2026/12/21 13:19:10",
+  "overall": {
+    "status": "normal",
+    "label": "平常通り"
+  },
+  "routes": [
+    {
+      "id": "jr-kyoto",
+      "name": "JR京都線",
+      "section": "総持寺 → 大阪",
+      "source": "https://trafficinfo.westjr.co.jp/kinki.html",
+      "status": "normal",
+      "label": "平常運転",
+      "detail": "遅れのお知らせなし"
+    },
+    {
+      "id": "osaka-metro",
+      "name": "大阪メトロ",
+      "section": "西梅田／梅田 → 本町",
+      "source": "https://subway.osakametro.co.jp/guide/subway_information.php",
+      "status": "normal",
+      "label": "通常運転",
+      "detail": "御堂筋線・四つ橋線とも通常運転"
+    },
+    {
+      "id": "hankyu-kyoto",
+      "name": "阪急京都線",
+      "section": "茨木市 → 大阪梅田",
+      "source": "https://www.hankyu.co.jp/railinfo/index.html",
+      "status": "normal",
+      "label": "平常運転",
+      "detail": "20分以上の遅れ情報なし"
+    }
+  ]
+}
