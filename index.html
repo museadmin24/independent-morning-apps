@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101418">
+<title>朝の通勤・支度</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>朝の通勤・支度</h1>
+    <p class="sub">毎日6:00・7:00・18:00に自動更新</p>
+  </header>
+
+  <section class="card" id="commute-card" aria-label="通勤情報">
+    <div class="card-head">
+      <h2>通勤</h2>
+      <span class="meta" id="commute-meta">読み込み中…</span>
+    </div>
+    <p class="headline" id="commute-headline">—</p>
+    <ul class="rows" id="commute-rows"></ul>
+    <p class="note" id="commute-note"></p>
+  </section>
+
+  <section class="card" id="weather-card" aria-label="朝の支度判定">
+    <div class="card-head">
+      <h2>朝の支度（茨木市）</h2>
+      <span class="meta" id="weather-meta">読み込み中…</span>
+    </div>
+    <p class="headline" id="weather-headline">—</p>
+    <ul class="rows" id="weather-rows"></ul>
+    <p class="note" id="weather-note"></p>
+  </section>
+
+  <footer>
+    <p>情報源:
+      <a href="https://trafficinfo.westjr.co.jp/kinki.html">JR西日本</a> /
+      <a href="https://subway.osakametro.co.jp/guide/subway_information.php">Osaka Metro</a> /
+      <a href="https://www.hankyu.co.jp/railinfo/index.html">阪急電鉄</a> /
+      <a href="https://open-meteo.com/">Open-Meteo</a>
+    </p>
+    <p>表示は自動判定の目安です。最新情報は各公式ページで確認してください。</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
