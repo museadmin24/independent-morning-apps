@@ -1,0 +1,40 @@
+name: 定時更新（通勤・天気）
+
+# 日本時間 6:00 / 7:00 / 18:00 に実行する（cronはUTC指定）
+on:
+  schedule:
+    - cron: '0 21 * * *' # 06:00 JST
+    - cron: '0 22 * * *' # 07:00 JST
+    - cron: '0 9 * * *'  # 18:00 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 通勤情報を更新
+        run: node scripts/update-commute.mjs
+      - name: 天気情報を更新
+        run: node scripts/update-weather.mjs
+      - name: 変更があればコミット
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/commute.json data/weather.json
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "データ更新 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M') JST"
+            git push
+          fi
