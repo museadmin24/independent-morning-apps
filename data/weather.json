@@ -1,33 +1,33 @@
 {
-  "processedAt": "2026-12-24T09:46:42.883Z",
-  "processedAtJst": "2026/12/24 18:46:42",
+  "processedAt": "2026-12-24T21:23:26.257Z",
+  "processedAtJst": "2026/12/25 6:23:26",
   "place": "茨木市",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "umbrella": {
-    "level": "none",
-    "label": "傘はいりません",
-    "morningMaxProb": 4,
-    "eveningMaxProb": 0,
-    "totalPrecipMm": 0,
-    "reason": "朝の降水確率 最大4%・帰り 最大0%、朝と帰りの降水量 合計0mm"
+    "level": "long",
+    "label": "傘、持っていって",
+    "morningMaxProb": 100,
+    "eveningMaxProb": 32,
+    "totalPrecipMm": 3.1,
+    "reason": "朝の降水確率 最大100%・帰り 最大32%、朝と帰りの降水量 合計3.1mm"
   },
   "clothing": {
-    "index": 37,
-    "outfit": "薄手コート／ジャケット＋長袖",
-    "avgApparent": 10.4,
+    "index": 29,
+    "outfit": "コート＋セーター",
+    "avgApparent": 6.3,
     "coatNeeded": true,
-    "reason": "日中の体感温度 平均10.4℃、朝の体感 最低4.6℃"
+    "reason": "日中の体感温度 平均6.3℃、朝の体感 最低4.4℃"
   },
-  "high": 14.3,
-  "low": 6.4,
+  "high": 8.5,
+  "low": 6.3,
   "tomorrow": {
-    "date": "2026-12-25",
-    "high": 8.9,
-    "low": 6.7,
-    "umbrellaLabel": "傘、持っていって",
-    "morningMaxProb": 100,
-    "eveningMaxProb": 30,
-    "totalPrecipMm": 10.8
+    "date": "2026-12-26",
+    "high": 6.8,
+    "low": 1,
+    "umbrellaLabel": "折りたたみ傘があると安心",
+    "morningMaxProb": 0,
+    "eveningMaxProb": 46,
+    "totalPrecipMm": 0.6
   },
   "source": "https://open-meteo.com/"
 }
