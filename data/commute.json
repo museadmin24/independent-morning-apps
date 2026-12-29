@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-28T22:29:15.479Z",
-  "checkedAtJst": "2026/12/29 7:29:15",
+  "checkedAt": "2026-12-29T09:47:37.937Z",
+  "checkedAtJst": "2026/12/29 18:47:37",
   "overall": {
-    "status": "normal",
-    "label": "平常通り"
+    "status": "delayed",
+    "label": "遅れあり"
   },
   "routes": [
     {
@@ -29,9 +29,9 @@
       "name": "阪急京都線",
       "section": "茨木市 → 大阪梅田",
       "source": "https://www.hankyu.co.jp/railinfo/index.html",
-      "status": "normal",
-      "label": "平常運転",
-      "detail": "20分以上の遅れ情報なし"
+      "status": "delayed",
+      "label": "遅延あり",
+      "detail": "現在、京都線の各列車に遅れはありますが、順次運行しております。"
     }
   ]
 }
