@@ -1,6 +1,6 @@
 {
-  "processedAt": "2026-12-29T22:25:17.669Z",
-  "processedAtJst": "2026/12/30 7:25:17",
+  "processedAt": "2026-12-30T09:45:10.645Z",
+  "processedAtJst": "2026/12/30 18:45:10",
   "place": "茨木市",
   "date": "2026-12-30",
   "umbrella": {
@@ -12,22 +12,22 @@
     "reason": "朝の降水確率 最大0%・帰り 最大0%、朝と帰りの降水量 合計0mm"
   },
   "clothing": {
-    "index": 28,
-    "outfit": "コート＋セーター",
-    "avgApparent": 5.4,
+    "index": 27,
+    "outfit": "厚手コート＋セーター",
+    "avgApparent": 5,
     "coatNeeded": true,
-    "reason": "日中の体感温度 平均5.4℃、朝の体感 最低-0.9℃"
+    "reason": "日中の体感温度 平均5℃、朝の体感 最低-0.7℃"
   },
-  "high": 9.6,
-  "low": 1.9,
+  "high": 8.8,
+  "low": 2.2,
   "tomorrow": {
     "date": "2026-12-31",
-    "high": 9.4,
-    "low": 3.3,
+    "high": 7.9,
+    "low": 3.7,
     "umbrellaLabel": "傘、持っていって",
-    "morningMaxProb": 27,
-    "eveningMaxProb": 100,
-    "totalPrecipMm": 8.2
+    "morningMaxProb": 47,
+    "eveningMaxProb": 99,
+    "totalPrecipMm": 10.8
   },
   "source": "https://open-meteo.com/"
 }
