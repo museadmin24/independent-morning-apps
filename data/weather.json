@@ -1,28 +1,28 @@
 {
-  "processedAt": "2027-01-01T09:45:15.752Z",
-  "processedAtJst": "2027/1/1 18:45:15",
+  "processedAt": "2027-01-01T21:23:34.446Z",
+  "processedAtJst": "2027/1/2 6:23:34",
   "place": "茨木市",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "umbrella": {
-    "level": "folding",
-    "label": "折りたたみ傘があると安心",
+    "level": "none",
+    "label": "傘はいりません",
     "morningMaxProb": 0,
-    "eveningMaxProb": 25,
-    "totalPrecipMm": 1.5,
-    "reason": "朝の降水確率 最大0%・帰り 最大25%、朝と帰りの降水量 合計1.5mm"
+    "eveningMaxProb": 0,
+    "totalPrecipMm": 0,
+    "reason": "朝の降水確率 最大0%・帰り 最大0%、朝と帰りの降水量 合計0mm"
   },
   "clothing": {
-    "index": 22,
+    "index": 18,
     "outfit": "厚手コート＋セーター",
-    "avgApparent": 2,
+    "avgApparent": 0.1,
     "coatNeeded": true,
-    "reason": "日中の体感温度 平均2℃、朝の体感 最低4.6℃"
+    "reason": "日中の体感温度 平均0.1℃、朝の体感 最低-2.9℃"
   },
-  "high": 8,
-  "low": 1.3,
+  "high": 6,
+  "low": 0.9,
   "tomorrow": {
-    "date": "2027-01-02",
-    "high": 6.4,
+    "date": "2027-01-03",
+    "high": 6,
     "low": 1,
     "umbrellaLabel": "傘はいりません",
     "morningMaxProb": 0,

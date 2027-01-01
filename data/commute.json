@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2027-01-01T09:45:13.378Z",
-  "checkedAtJst": "2027/1/1 18:45:13",
+  "checkedAt": "2027-01-01T21:23:31.614Z",
+  "checkedAtJst": "2027/1/2 6:23:31",
   "overall": {
-    "status": "normal",
-    "label": "平常通り"
+    "status": "delayed",
+    "label": "遅れあり"
   },
   "routes": [
     {
@@ -11,9 +11,9 @@
       "name": "JR京都線",
       "section": "総持寺 → 大阪",
       "source": "https://trafficinfo.westjr.co.jp/kinki.html",
-      "status": "normal",
-      "label": "平常運転",
-      "detail": "遅れのお知らせなし"
+      "status": "delayed",
+      "label": "遅れあり",
+      "detail": "大阪 京都 遅延 車両・線路確認 https://trafficinfo.westjr.co.jp/kinki.html"
     },
     {
       "id": "osaka-metro",
