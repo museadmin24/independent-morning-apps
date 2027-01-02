@@ -1,6 +1,6 @@
 {
-  "processedAt": "2027-01-01T22:26:36.796Z",
-  "processedAtJst": "2027/1/2 7:26:36",
+  "processedAt": "2027-01-02T09:31:11.377Z",
+  "processedAtJst": "2027/1/2 18:31:11",
   "place": "茨木市",
   "date": "2027-01-02",
   "umbrella": {
@@ -13,17 +13,17 @@
   },
   "clothing": {
     "index": 18,
-    "outfit": "厚手コート＋セーター",
-    "avgApparent": 0.1,
+    "outfit": "ダウンコート・マフラー・手袋",
+    "avgApparent": -0.1,
     "coatNeeded": true,
-    "reason": "日中の体感温度 平均0.1℃、朝の体感 最低-2.9℃"
+    "reason": "日中の体感温度 平均-0.1℃、朝の体感 最低-4.2℃"
   },
-  "high": 6,
-  "low": 0.9,
+  "high": 5.6,
+  "low": 0.1,
   "tomorrow": {
     "date": "2027-01-03",
-    "high": 6,
-    "low": 1,
+    "high": 5.9,
+    "low": 1.1,
     "umbrellaLabel": "傘はいりません",
     "morningMaxProb": 0,
     "eveningMaxProb": 0,
